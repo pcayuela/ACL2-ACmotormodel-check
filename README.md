@@ -126,6 +126,12 @@ cert.pl --acl2 "$ACL2" top-acl2r  # the two ACL2(r)-only extensions
 Each certifies its own book and, transitively, everything it depends
 on, from a clean state. A clean run should produce no errors.
 
+## Lean 4 version
+
+A later, separate Lean 4 (Mathlib) version of these results is in
+[acl2-papers-lean4](https://github.com/pcayuela/acl2-papers-lean4),
+folder `AcMachine/`. The ACL2 books here remain the reference for the paper.
+
 ## Citation
 
 If you use this in academic work, please cite the original paper
